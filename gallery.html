@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | الکتاب اسلامک ہائی سکول</title>
+    <meta name="description" content="الکتاب اسلامک ہائی سکول کی تصاویر اور گیلری۔">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div>فون: <span class="english-text">03415001703</span> | واٹس ایپ: <span
+                    class="english-text">03219840605</span></div>
+            <div>
+                <a href="mailto:al.kitab.islamic.school@gmail.com"
+                    class="english-text">al.kitab.islamic.school@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo-area">
+                    <img src="logo.png" alt="الکتاب اسلامک ہائی سکول"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\' viewBox=\'0 0 80 80\'><rect width=\'80\' height=\'80\' fill=\'%230f4c3a\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'white\' font-size=\'16\'>Logo</text></svg>'">
+                    <div class="site-title">
+                        <h1>الکتاب اسلامک ہائی سکول</h1>
+                        <span class="registered">(registered)</span>
+                    </div>
+                </div>
+                <button class="menu-toggle" id="menuToggle">&#9776;</button>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav>
+            <div class="container">
+                <ul id="navMenu">
+                    <li><a href="index.html">home</a></li>
+                    <li><a href="about.html">about us</a></li>
+                    <li><a href="vision-mission.html">vision & mission</a></li>
+                    <li><a href="campuses.html">campuses</a></li>
+                    <li><a href="academics.html">academics</a></li>
+                    <li><a href="quran-education.html">quran education</a></li>
+                    <li><a href="admissions.html">admissions</a></li>
+                    <li><a href="registration.html">registration form</a></li>
+                    <li><a href="boarding.html">boarding facility</a></li>
+                    <li><a href="gallery.html" class="active">gallery</a></li>
+                    <li><a href="contact.html">contact us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="section"
+        style="background-color: var(--primary-color); color: white; padding: 40px 0; text-align: center;">
+        <div class="container">
+            <h1
+                style="color: var(--secondary-color); font-family: 'Inter', sans-serif; text-transform: lowercase; margin-bottom: 0;">
+                gallery</h1>
+            <p>ادارے کی تصاویر</p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="section container">
+        <div class="gallery-grid animate-on-scroll">
+            <div class="gallery-item">
+                <img src="gallery1.jpg" alt="Gallery Image 1"
+                    onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\' viewBox=\'0 0 400 300\'><rect width=\'400\' height=\'300\' fill=\'%23e0e5e3\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%230f4c3a\' font-size=\'16\'>School Building</text></svg>'">
+            </div>
+            <div class="gallery-item">
+                <img src="gallery2.jpg" alt="Gallery Image 2"
+                    onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\' viewBox=\'0 0 400 300\'><rect width=\'400\' height=\'300\' fill=\'%23e0e5e3\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%230f4c3a\' font-size=\'16\'>Classroom</text></svg>'">
+            </div>
+            <div class="gallery-item">
+                <img src="gallery3.jpg" alt="Gallery Image 3"
+                    onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\' viewBox=\'0 0 400 300\'><rect width=\'400\' height=\'300\' fill=\'%23e0e5e3\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%230f4c3a\' font-size=\'16\'>Quran Class</text></svg>'">
+            </div>
+            <div class="gallery-item">
+                <img src="gallery4.jpg" alt="Gallery Image 4"
+                    onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\' viewBox=\'0 0 400 300\'><rect width=\'400\' height=\'300\' fill=\'%23e0e5e3\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%230f4c3a\' font-size=\'16\'>Activities</text></svg>'">
+            </div>
+            <div class="gallery-item">
+                <img src="gallery5.jpg" alt="Gallery Image 5"
+                    onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\' viewBox=\'0 0 400 300\'><rect width=\'400\' height=\'300\' fill=\'%23e0e5e3\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%230f4c3a\' font-size=\'16\'>Boarding</text></svg>'">
+            </div>
+            <div class="gallery-item">
+                <img src="gallery6.jpg" alt="Gallery Image 6"
+                    onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\' viewBox=\'0 0 400 300\'><rect width=\'400\' height=\'300\' fill=\'%23e0e5e3\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%230f4c3a\' font-size=\'16\'>Library/Lab</text></svg>'">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <h3>الکتاب اسلامک ہائی سکول</h3>
+                    <p>جدید تعلیم شرعی اصولوں کے مطابق۔ ایک ایسا ادارہ جہاں تعلیم کے ساتھ تربیت بھی دی جاتی ہے۔</p>
+                </div>
+                <div class="footer-col">
+                    <h3>رابطہ معلومات</h3>
+                    <ul>
+                        <li>فون: <span class="english-text">03415001703</span></li>
+                        <li>واٹس ایپ: <span class="english-text">03219840605</span></li>
+                        <li>ای میل: <a href="mailto:al.kitab.islamic.school@gmail.com"
+                                class="english-text">al.kitab.islamic.school@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 الکتاب اسلامک ہائی سکول. تمام حقوق محفوظ ہیں۔
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
